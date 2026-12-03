@@ -12,6 +12,8 @@ import { article as robotsTxtForAiCrawlers } from "./guides/robots-txt-for-ai-cr
 import { article as howToRankOnChatgpt } from "./guides/how-to-rank-on-chatgpt";
 import { article as googleAiOverview } from "./guides/google-ai-overview";
 import { article as faqSchemaExample } from "./guides/faq-schema-example";
+import { article as gptbot } from "./guides/gptbot";
+import { article as rankOnGoogleMapsIndia } from "./guides/rank-on-google-maps-india";
 
 /** Guides added 24 Nov 2026 (SEO keyword plan), one file each in ./guides. */
 const GUIDES = [
@@ -25,6 +27,8 @@ const GUIDES = [
   howToRankOnChatgpt,
   googleAiOverview,
   faqSchemaExample,
+  gptbot,
+  rankOnGoogleMapsIndia,
 ];
 
 
@@ -171,12 +175,12 @@ const CORE_ARTICLES: Article[] = [
     title: "What is GEO (Generative Engine Optimization) in SEO?",
     metaTitle: "What Is GEO in SEO? Generative Engine Optimization",
     description:
-      "What GEO means in SEO, how generative engine optimization works, and simple steps to get your brand named in ChatGPT, Gemini and AI Overviews.",
+      "What GEO means in SEO, how generative engine optimization works, and simple steps to get named in ChatGPT, Gemini and AI Overviews.",
     keywords: ["what is GEO", "what is GEO in SEO", "generative engine optimization", "GEO SEO", "AI search optimization", "LLM SEO"],
     published: "2026-11-09",
-    updated: "2026-11-24",
+    updated: "2026-12-03",
     answer:
-      "GEO (Generative Engine Optimization) is the practice of making your brand, pages and facts easy for generative AI — ChatGPT, Gemini, Perplexity, Claude and Google AI Overviews — to find, understand, trust and cite, so your business is named and linked inside AI-written answers. The term comes from a 2023 research paper by Princeton and partner researchers.",
+      "GEO (Generative Engine Optimization) means getting your brand named and cited in AI answers from ChatGPT, Gemini, Perplexity and Google AI Overviews. It builds on SEO: AI tools can only use pages they can read, so you make your site readable, your facts clear and your business mentioned on trusted sites.",
     keyPoints: [
       "GEO is measured by how often AI answers mention you, link to you and describe you correctly.",
       "AI assistants that search the web mostly draw on existing search indexes (Google, Bing) plus their own crawlers, so SEO is still step one.",
@@ -227,6 +231,7 @@ const CORE_ARTICLES: Article[] = [
         paragraphs: [
           "Pick 20–100 questions your buyers ask, ask each AI assistant those questions repeatedly, and record how often you are named, linked and recommended — and how often competitors are. Report rates with the sample size, because single answers vary. Our step-by-step guide on [how to measure GEO](/learn/how-to-measure-geo) covers the method in detail.",
           "For a quick first look, the free [AI visibility checker](/tools/ai-visibility-checker) asks ChatGPT, Gemini and Perplexity whether they name your business. MyWebRank’s paid plan repeats those checks every week and turns the gaps into a fix list. Try the [free website check](/free-check) to see your GEO score today.",
+          "Our guide on [how to measure GEO](/learn/how-to-measure-geo) shows the metrics step by step, and our list of the [best GEO tools for small businesses](/learn/best-ai-visibility-tools) compares the tools that track them.",
         ],
       },
     ],
@@ -235,6 +240,7 @@ const CORE_ARTICLES: Article[] = [
       { q: "Who coined the term Generative Engine Optimization?", a: "The term was introduced in the 2023 research paper “GEO: Generative Engine Optimization” by Pranjal Aggarwal and colleagues from Princeton University and partner institutions. It is freely available to read on arXiv." },
       { q: "Can you pay to appear in ChatGPT answers?", a: "Organic ChatGPT answers cannot be bought. Brands appear because their pages and third-party mentions are retrieved and trusted. Be wary of anyone who guarantees AI mentions." },
       { q: "Does blocking GPTBot stop my site appearing in ChatGPT?", a: "Blocking GPTBot stops OpenAI using your pages for model training. Appearing in ChatGPT search results depends on OAI-SearchBot, which is a separate user agent. Most businesses that want visibility allow both." },
+      { q: "How long does GEO take?", a: "Fixes that let AI robots read your site can show up within weeks, once the pages are crawled again. Getting named more often in AI answers usually takes three to six months of steady work, because it depends on mentions, reviews and listings on other sites too. Measure it monthly; see how to measure GEO." },
     ],
     related: ["how-to-measure-geo", "seo-vs-aeo-vs-geo", "how-to-get-mentioned-by-chatgpt"],
     cta: { label: "See if AI mentions you", href: "/free-check" },
@@ -248,9 +254,9 @@ const CORE_ARTICLES: Article[] = [
       "SEO vs AEO vs GEO in plain words: what each one optimises for, where they overlap, and which your business needs first.",
     keywords: ["SEO vs AEO vs GEO", "AEO vs GEO", "SEO vs GEO", "difference between SEO AEO GEO", "SEO AEO GEO"],
     published: "2026-11-09",
-    updated: "2026-11-24",
+    updated: "2026-12-03",
     answer:
-      "SEO (Search Engine Optimization) helps your pages rank in Google and Bing results. AEO (Answer Engine Optimization) helps a specific answer on your page get quoted in featured snippets, AI Overviews and voice results. GEO (Generative Engine Optimization) helps your brand get named and cited inside AI-written answers from ChatGPT, Gemini, Perplexity and Claude. They stack: SEO first, then AEO, then GEO.",
+      "SEO gets your pages ranked in Google results, AEO gets your answer quoted directly in snippets, AI Overviews and voice assistants, and GEO gets your brand named in AI answers from ChatGPT, Gemini and Perplexity. They build on each other, so most businesses start with SEO basics and add AEO and GEO on top.",
     keyPoints: [
       "SEO goal: rank. Metric: positions, clicks, impressions.",
       "AEO goal: be the quoted answer. Metric: featured snippets, AI Overview inclusions, “People also ask” wins.",
@@ -291,6 +297,7 @@ const CORE_ARTICLES: Article[] = [
           "Fix SEO basics: indexing, titles and meta descriptions, page speed, mobile layout, HTTPS, a sitemap ([checklist](/learn/website-seo-audit-checklist)).",
           "Add AEO: rewrite key pages around customer questions with direct answers and FAQ structured data.",
           "Add GEO: allow AI crawlers, make your business details consistent everywhere, get listed on the sites AI cites for your category, and track AI mentions monthly (the free [AI visibility checker](/tools/ai-visibility-checker) shows whether ChatGPT, Gemini and Perplexity name you today).",
+          "Prefer to read in Hindi? See [AEO kya hai](/hi/learn/aeo-kya-hai) and [GEO kya hai](/hi/learn/geo-kya-hai).",
         ],
       },
       {
@@ -316,22 +323,23 @@ const CORE_ARTICLES: Article[] = [
   {
     slug: "how-to-get-mentioned-by-chatgpt",
     title: "How to get my business on ChatGPT (and Gemini and Perplexity)",
-    metaTitle: "How to Get Your Business on ChatGPT and Recommended",
+    metaTitle: "How to Get Your Business Found and Recommended on ChatGPT",
     description:
-      "How to get your business found and recommended on ChatGPT. The reviews, listings, content and schema AI looks for, plus a free way to check.",
+      "How to get your business on ChatGPT, Gemini and Perplexity: the reviews, listings, content and schema AI looks for, plus a free check.",
     keywords: [
       "how to get my business on ChatGPT",
       "how to get your business recommended on ChatGPT",
       "how to get my business found on ChatGPT",
+      "how to get my business recommended by ChatGPT",
       "get mentioned by ChatGPT",
       "ChatGPT SEO",
       "AI visibility",
       "Perplexity SEO",
     ],
     published: "2026-11-09",
-    updated: "2026-11-24",
+    updated: "2026-12-03",
     answer:
-      "To get your business on ChatGPT and other AI assistants: let their crawlers into your site, get indexed in both Google and Bing, state who you are and what you offer clearly and consistently, publish pages that directly answer buyer questions with specific facts, and get listed on the third-party pages AI already cites for your category. Then measure mentions over many sampled answers each month.",
+      "To get your business on ChatGPT, let AI crawlers read your site, get indexed in Google and Bing, say clearly who you are and what you offer, answer buyer questions on your pages, and get listed on the review and directory sites AI trusts. Then check regularly whether ChatGPT names you.",
     keyPoints: [
       "There is no paid placement in organic ChatGPT answers — mentions are earned.",
       "OAI-SearchBot (ChatGPT search), PerplexityBot and Claude-SearchBot must be allowed in robots.txt and not blocked by your firewall.",
@@ -389,6 +397,7 @@ const CORE_ARTICLES: Article[] = [
         paragraphs: [
           "AI answers change from one try to the next, so a single screenshot proves little. Ask the same set of questions repeatedly across assistants and track the rate at which you’re named and linked, compared with competitors. Our guide to [tracking brand mentions in ChatGPT](/learn/track-brand-mentions-in-chatgpt) walks through a simple method.",
           "For a quick first answer, the free [AI visibility checker](/tools/ai-visibility-checker) asks ChatGPT, Gemini and Perplexity whether they name your business. [MyWebRank](/how-it-works) repeats those checks every week on the paid plan and turns gaps into a fix list.",
+          "This guide is about getting your business recommended by name. If you want ChatGPT search to cite your website’s pages as sources, read [how to rank your website on ChatGPT](/learn/how-to-rank-on-chatgpt).",
         ],
       },
     ],
@@ -399,6 +408,8 @@ const CORE_ARTICLES: Article[] = [
       { q: "Can I guarantee my business will be recommended by ChatGPT?", a: "No one can guarantee it. AI answers vary and depend on many sources. What you can do is remove barriers, publish citable content and earn mentions — and measure the rate honestly." },
       { q: "Does ChatGPT use Google or Bing?", a: "ChatGPT search uses OpenAI’s own crawler (OAI-SearchBot) together with third-party search providers; Microsoft Bing has historically been a major partner. Being well indexed in Bing as well as Google is a sensible step." },
       { q: "Does Google AI Overviews use the same signals?", a: "AI Overviews are generated from Google’s own search index, so normal Google SEO — indexing, helpful content, authority — is what gets you included. Google says there are no extra requirements or special files needed to appear in them." },
+      { q: "How long does it take for ChatGPT to mention my business?", a: "There is no fixed time. Once OAI-SearchBot can read your pages and they are indexed, ChatGPT search can cite them within days or weeks. Being recommended by name usually takes longer, often a few months, because it also depends on reviews and mentions on other trusted sites." },
+      { q: "Can I pay to appear on ChatGPT?", a: "Not in ChatGPT’s normal answers. Recommendations come from what the model learned and the pages ChatGPT search finds, not from payment. Be careful with anyone who sells guaranteed ChatGPT mentions." },
     ],
     related: ["track-brand-mentions-in-chatgpt", "how-to-rank-on-chatgpt", "what-is-geo"],
     cta: { label: "Check if AI can find you", href: "/free-check" },
@@ -538,14 +549,14 @@ const CORE_ARTICLES: Article[] = [
   {
     slug: "llms-txt-guide",
     title: "llms.txt in SEO: what it is, what it does and whether you need one",
-    metaTitle: "llms.txt in SEO: What It Is and Does It Help?",
+    metaTitle: "llms.txt in SEO: 3 Examples and Does It Help?",
     description:
-      "What llms.txt does for SEO and AI search, what it can't do, and how to set it up the right way. An honest guide for site owners.",
-    keywords: ["llms.txt in SEO", "what is llms.txt", "does llms.txt help SEO", "llms.txt", "llms-full.txt"],
+      "What llms.txt does for SEO and AI search, with 3 real llms.txt examples you can copy. The honest answer on whether you need one.",
+    keywords: ["llms.txt example", "llms.txt in SEO", "what is llms.txt", "does llms.txt help SEO", "llms-full.txt"],
     published: "2026-11-09",
-    updated: "2026-11-24",
+    updated: "2026-12-03",
     answer:
-      "llms.txt is a proposed standard (llmstxt.org, 2024): a Markdown file at yoursite.com/llms.txt with your site’s name, a one-paragraph summary and a list of your most important pages with short descriptions. It gives AI tools a clean map of your site. It is cheap to add and harmless, but not every AI system reads it yet.",
+      "llms.txt is a text file at yoursite.com/llms.txt that summarises your business for AI tools and links to your key pages. It does not improve your Google rankings, and no major AI company has promised to use it, but some AI tools may read it. It takes minutes to make, so it is a cheap extra, not a priority.",
     keyPoints: [
       "Location: the root of your domain, e.g. https://example.com/llms.txt.",
       "Format: an H1 with the name, a > blockquote summary, optional notes, then H2 sections of Markdown links.",
@@ -565,7 +576,7 @@ const CORE_ARTICLES: Article[] = [
         id: "example-bakery",
         heading: "llms.txt example 1: a local bakery",
         paragraphs: [
-          "Below are three made-up businesses on made-up example domains, so you can see how the same format fits different kinds of business. Each table shows one line of the file per row, in order, with what that line is for. Copy the left column into a plain text file, leave a blank line between sections, and swap in your own details.",
+          "Below are three made-up businesses on made-up example domains, so you can see how the same format fits different kinds of business. Each table explains the file line by line, and below it is the complete file as one block you can copy. Paste it into a plain text file and swap in your own details.",
           "First, a small local shop. Keep it short: what you sell, where you are, and the five or six pages a customer actually needs.",
         ],
         table: {
@@ -583,6 +594,7 @@ const CORE_ARTICLES: Article[] = [
             ["- [Our story](https://greenleaf-bakery.example.com/about): founded in 2015 by two home bakers", "A lower-priority page."],
           ],
         },
+        code: "# Greenleaf Bakery\n\n> Eggless cakes, breads and cookies baked fresh daily in Indiranagar, Bengaluru. Open 8am–9pm, home delivery within 5 km.\n\n- Custom birthday cakes need 24 hours’ notice.\n- All products are 100% eggless and vegetarian.\n\n## Pages\n\n- [Menu and prices](https://greenleaf-bakery.example.com/menu): all cakes, breads and cookies with prices in rupees\n- [Order a custom cake](https://greenleaf-bakery.example.com/custom-cakes): sizes, flavours and how to order\n- [Visit us](https://greenleaf-bakery.example.com/contact): address, map, phone and opening hours\n\n## Optional\n\n- [Our story](https://greenleaf-bakery.example.com/about): founded in 2015 by two home bakers",
       },
       {
         id: "example-b2b",
@@ -606,6 +618,7 @@ const CORE_ARTICLES: Article[] = [
             ["- [Blog](https://northwind-payroll.example.com/blog): guides on payroll rules", "A page AI tools can skip."],
           ],
         },
+        code: "# Northwind Payroll Services\n\n> Payroll, PF and ESI compliance outsourcing for Indian companies with 20–500 employees. Based in Pune, serving clients across India.\n\n- We do not offer recruitment or staffing services.\n\n## Services\n\n- [Payroll processing](https://northwind-payroll.example.com/payroll): monthly payroll, payslips and Form 16\n- [PF and ESI compliance](https://northwind-payroll.example.com/compliance): registrations, monthly filings and inspections\n- [Pricing](https://northwind-payroll.example.com/pricing): per-employee monthly fees\n\n## Case studies\n\n- [Manufacturing client, 300 staff](https://northwind-payroll.example.com/case-studies/manufacturing): how payroll moved over in one month\n\n## Optional\n\n- [Blog](https://northwind-payroll.example.com/blog): guides on payroll rules",
       },
       {
         id: "example-store",
@@ -629,6 +642,7 @@ const CORE_ARTICLES: Article[] = [
             ["- [Our weavers](https://kora-handloom.example.com/weavers): the families who make our products", "A page AI tools can skip."],
           ],
         },
+        code: "# Kora Handloom\n\n> Handwoven cotton sarees, dupattas and home linen from weavers in Andhra Pradesh. Ships across India; cash on delivery available.\n\n## Shop\n\n- [Cotton sarees](https://kora-handloom.example.com/sarees): handwoven sarees with prices and fabric details\n- [Home linen](https://kora-handloom.example.com/home): bedsheets, cushion covers and table linen\n\n## Policies\n\n- [Shipping](https://kora-handloom.example.com/shipping): delivery times and charges by city\n- [Returns and exchanges](https://kora-handloom.example.com/returns): 7-day return rules\n\n## Optional\n\n- [Our weavers](https://kora-handloom.example.com/weavers): the families who make our products",
       },
       {
         id: "does-it-work",
@@ -657,6 +671,7 @@ const CORE_ARTICLES: Article[] = [
           "Give each page a one-line description in plain language.",
           "Generate the file with the [free llms.txt generator](/tools/llms-txt-generator), or write it by hand in Markdown.",
           "Upload it to the root of your website so it opens at yoursite.com/llms.txt, and update it when key pages change.",
+          "The fastest way: [create your llms.txt free](/tools/llms-txt-generator) with our generator, which also checks a file you already have. And remember that llms.txt does not allow or block anything; access rules belong in robots.txt, explained in our guide to [robots.txt for AI crawlers](/learn/robots-txt-for-ai-crawlers).",
         ],
       },
     ],
@@ -664,6 +679,8 @@ const CORE_ARTICLES: Article[] = [
       { q: "Is llms.txt the same as robots.txt?", a: "No. robots.txt tells crawlers what they may or may not fetch. llms.txt is a human- and AI-readable summary of what your site is about and which pages matter. You should have both." },
       { q: "Does llms.txt improve SEO rankings?", a: "There is no evidence that llms.txt affects Google rankings. Its purpose is to help AI tools understand your site quickly. Rankings still depend on crawlable, indexable, genuinely helpful pages, so fix those first and treat llms.txt as a small extra." },
       { q: "Where do I upload llms.txt in WordPress?", a: "Upload it to your site’s root folder (the same folder as wp-config.php) using your host’s file manager or FTP, or use an SEO plugin that supports llms.txt." },
+      { q: "Does Google use llms.txt?", a: "No. Google has said its search systems don’t rely on llms.txt, for rankings or for AI Overviews. Google relies on normal crawling, robots.txt and structured data. llms.txt is aimed at other AI tools that may choose to read it." },
+      { q: "Is llms.txt the same as robots.txt?", a: "No. robots.txt tells robots which pages they may or may not read, and well-behaved crawlers follow it. llms.txt is a summary of your site with links to key pages, written for AI tools. It does not allow or block anything." },
     ],
     related: ["robots-txt-for-ai-crawlers", "what-is-geo", "how-to-get-mentioned-by-chatgpt"],
     cta: { label: "Make your llms.txt free", href: "/tools/llms-txt-generator" },

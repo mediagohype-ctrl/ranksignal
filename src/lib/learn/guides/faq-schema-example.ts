@@ -75,9 +75,9 @@ export const article: Article = {
     "Working FAQ schema examples in JSON-LD for service pages, products and blogs. Copy the code, swap your questions, and test it free.",
   keywords: ["faq schema example", "faq schema json-ld example", "FAQPage schema example", "faq structured data example"],
   published: "2026-11-27",
-  updated: "2026-11-27",
+  updated: "2026-12-03",
   answer:
-    "A FAQ schema example is a block of JSON-LD code with the type FAQPage. Inside “mainEntity” you list each question as a Question with a “name”, and its answer as an acceptedAnswer with a “text”. You paste the block into the page’s HTML, and the same questions and answers must also be visible on that page.",
+    "A basic FAQ schema uses the FAQPage type with a mainEntity list. Each item is a Question with a name (the question) and an acceptedAnswer that holds the answer text. Paste the JSON-LD into the page, and make sure the same questions and answers are visible on that page.",
   keyPoints: [
     "FAQ schema uses the schema.org type FAQPage, written as JSON-LD inside a <script type=\"application/ld+json\"> tag.",
     "Each item needs three things: the Question, its name (the question text) and an acceptedAnswer with the answer text.",

@@ -2,7 +2,7 @@ import type { LucideIcon } from "lucide-react";
 import { BellRing, ListChecks, MessageSquareText, ScanSearch } from "lucide-react";
 import { BRAND } from "@/lib/brand";
 import { SELF_FIX_LINE } from "@/lib/billing/offer";
-import { DFY_PLAN, SELF_PLAN, aiCheckedLine, freq, num } from "./plans";
+import { DFY_PLAN, SELF_PLAN, aiCheckedLine, freq, inr, num } from "./plans";
 
 /**
  * What a feature needs from an outside data supplier before it can run. The page turns this into "Coming next"
@@ -112,6 +112,14 @@ export const RISK_CLASSES = [
 
 /** The 5 most important questions, in plain words (home page + FAQ markup). */
 export const FAQS: { q: string; a: string }[] = [
+  {
+    q: "What are AEO and GEO?",
+    a: "AEO (answer engine optimization) means writing your pages so Google snippets, AI Overviews and voice assistants can quote your answer directly. GEO (generative engine optimization) means getting your business named and cited in AI answers from ChatGPT, Gemini and Perplexity. Both build on normal SEO.",
+  },
+  {
+    q: `How is ${BRAND.name} different from Semrush or Ahrefs?`,
+    a: `Semrush and Ahrefs are large toolkits for SEO professionals, priced in dollars, with deep keyword and backlink data. ${BRAND.name} is built for small businesses and agencies in India: it checks Google and AI answers together, explains each problem in plain words with a ready-to-paste fix, costs ${inr(SELF_PLAN.price)} a month, and our team can do the work for you.`,
+  },
   {
     q: "What does it mean to show up in AI answers?",
     a: "More and more people ask ChatGPT, Gemini or Google's AI for a recommendation instead of searching. Showing up means these assistants know your business, name it, and link to your website when someone asks about what you sell.",

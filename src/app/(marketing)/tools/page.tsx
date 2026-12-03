@@ -31,8 +31,10 @@ const TOOL_GROUPS: { id: string; title: string; intro: string; tools: Tool[] }[]
       { href: "/free-check", preview: "score", icon: <ScanSearch />, title: "Free website check", body: "Your score out of 100 for Google and AI, and the top things to fix." },
       { href: "/tools/meta-tag-checker", preview: "meta", icon: <Tag />, title: "Meta title & description checker", body: "Is your Google headline and summary the right length, and do shares show a preview?" },
       { href: "/tools/heading-checker", preview: "headings", icon: <Heading />, title: "Heading checker", body: "See a page's H1 to H6 outline and spot missing, repeated or skipped headings." },
-      { href: "/tools/schema-checker", preview: "schema", icon: <Braces />, title: "Schema markup checker", body: "Find the structured data on a page and the fields Google expects for each type." },
+      { href: "/tools/schema-checker", preview: "schema", icon: <Braces />, title: "FAQ schema checker & schema validator", body: "Test FAQ and other JSON-LD markup for errors and the fields Google expects for each type." },
       { href: "/tools/broken-link-checker", preview: "links", icon: <Link2Off />, title: "Broken link checker", body: "Test every link on a page and find the ones that fail, redirect or time out." },
+      { href: "/tools/shopify-seo-checker", preview: "score", icon: <ScanSearch />, title: "Shopify SEO checker", body: "The free website check for Shopify stores, with where to fix each problem in Shopify." },
+      { href: "/tools/wordpress-seo-checker", preview: "score", icon: <ScanSearch />, title: "WordPress SEO checker", body: "The free website check for WordPress sites, with fixes for Yoast and Rank Math." },
     ],
   },
   {

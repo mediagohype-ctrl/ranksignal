@@ -11,6 +11,7 @@ import { PAGE_TOOL_LIMITS } from "@/lib/free-check/limits";
 import { staticPageMetadata } from "@/lib/seo/metadata";
 import { PAGE_SEO } from "@/lib/seo/pages";
 import { breadcrumbLd, faqLdFromQa, webPageLd } from "@/lib/seo/schema";
+import { PageByline } from "@/components/marketing/page-byline";
 
 const PATH = "/tools/meta-tag-checker" as const;
 const DESCRIPTION = PAGE_SEO[PATH].description;
@@ -43,6 +44,7 @@ export default function MetaTagCheckerPage() {
         ]}
       />
       <PageHero
+        byline={<PageByline path={PATH} />}
         eyebrow="Free tool"
         title="Free meta title and description checker"
         intro={

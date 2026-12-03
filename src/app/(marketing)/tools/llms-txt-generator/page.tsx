@@ -8,6 +8,7 @@ import { QaSection, SourcesList, type Qa } from "@/components/marketing/answers"
 import { staticPageMetadata } from "@/lib/seo/metadata";
 import { PAGE_SEO } from "@/lib/seo/pages";
 import { breadcrumbLd, faqLdFromQa, webPageLd } from "@/lib/seo/schema";
+import { PageByline } from "@/components/marketing/page-byline";
 
 const PATH = "/tools/llms-txt-generator" as const;
 const DESCRIPTION = PAGE_SEO[PATH].description;
@@ -16,7 +17,8 @@ export const metadata: Metadata = staticPageMetadata(PATH);
 
 const HOW = [
   { q: "What is an AI guide file?", a: "A short text file on your website (yoursite.com/llms.txt) that tells AI tools what your business does and which pages to read first. Experts call it llms.txt." },
-  { q: "Where do I put it?", a: "Upload it to the main folder of your website, next to your home page. Your web person or hosting file manager can do it in a minute." },
+  { q: "Where do I upload llms.txt?", a: "Upload it to the main (root) folder of your website, so it opens at yoursite.com/llms.txt, next to your robots.txt. Your web person or your hosting file manager can do it in a minute." },
+  { q: "How do I check my llms.txt file?", a: "Use the checker tab above: enter your website address and we fetch yoursite.com/llms.txt, check that it has a title line, a one-line summary, sections and correctly written links, and tell you what to fix. You can also paste the text in." },
   { q: "Will AI tools use it?", a: "Some AI tools read it today and more are starting to. It's free, takes two minutes and does no harm." },
 ];
 
@@ -43,6 +45,7 @@ export default function AiGuideFileMakerPage() {
         ]}
       />
       <PageHero
+        byline={<PageByline path={PATH} />}
         eyebrow="Free tool"
         title="Free llms.txt generator and checker for your website"
         intro={<p>Tell ChatGPT and other AI tools who you are and which pages matter. Fill in the boxes, then download your file, or check the AI guide file you already have.</p>}
@@ -114,6 +117,10 @@ const MORE: Qa[] = [
   {
     q: "Is llms.txt the same as robots.txt?",
     a: "No. robots.txt decides which robots may read your pages, and it is an official standard published in 2022 as RFC 9309. llms.txt only suggests what to read first. If your robots.txt blocks AI robots, an llms.txt file will not help, so check your robots.txt rules before anything else.",
+  },
+  {
+    q: "Does llms.txt help SEO?",
+    a: "Not for Google rankings: Google has said its search systems don't rely on llms.txt. It is a small extra that may help other AI tools understand your business. Read the full, honest answer in our guide to llms.txt in SEO.",
   },
   {
     q: "Do I need llms.txt to appear in Google's AI answers?",

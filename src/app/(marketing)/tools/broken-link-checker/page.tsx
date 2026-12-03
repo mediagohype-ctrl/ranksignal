@@ -9,6 +9,7 @@ import { LINK_CHECK_LIMITS } from "@/lib/tools/link-check";
 import { staticPageMetadata } from "@/lib/seo/metadata";
 import { PAGE_SEO } from "@/lib/seo/pages";
 import { breadcrumbLd, faqLdFromQa, webPageLd } from "@/lib/seo/schema";
+import { PageByline } from "@/components/marketing/page-byline";
 
 const PATH = "/tools/broken-link-checker" as const;
 const DESCRIPTION = PAGE_SEO[PATH].description;
@@ -38,6 +39,7 @@ export default function BrokenLinkCheckerPage() {
         ]}
       />
       <PageHero
+        byline={<PageByline path={PATH} />}
         eyebrow="Free tool"
         title="Free broken link checker for any web page"
         intro={<p>Enter one page address. We test every link and image on it and show which ones are broken, redirect or time out, and what to do about each.</p>}

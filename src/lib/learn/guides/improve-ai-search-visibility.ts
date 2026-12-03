@@ -3,9 +3,9 @@ import type { Article } from "@/lib/learn/articles";
 export const article: Article = {
   slug: "improve-ai-search-visibility",
   title: "How to improve AI search visibility: 9 steps for small businesses",
-  metaTitle: "How to Improve AI Search Visibility: Step-by-Step",
+  metaTitle: "How to Improve AI Search Visibility: 9 Simple Steps",
   description:
-    "How to improve your AI search visibility on ChatGPT, Gemini, Perplexity and Google AI Overviews. Practical steps any business can start today.",
+    "9 practical steps to improve your AI search visibility on ChatGPT, Gemini, Perplexity and Google AI Overviews. Start today, for free.",
   keywords: [
     "how to improve AI search visibility",
     "improve AI visibility",
@@ -14,9 +14,9 @@ export const article: Article = {
     "AI search visibility for small business",
   ],
   published: "2026-11-24",
-  updated: "2026-11-24",
+  updated: "2026-12-03",
   answer:
-    "To improve AI search visibility, let AI robots read your website, state your key facts clearly, answer customer questions at the top of each page, add structured data and an llms.txt file, get listed on trusted sites, keep your Google Business Profile complete, update pages regularly and measure what AI assistants say every month.",
+    "Improve AI search visibility in 9 steps: let AI bots in, make your facts clear, answer questions up front, add schema and an llms.txt file, get mentioned on trusted sites, keep your Google Business Profile complete, then keep pages fresh and measure what AI assistants say every month.",
   keyPoints: [
     "AI assistants can only name you if they can read your site and find you on pages they trust.",
     "Clear, matching facts (name, services, city, prices) make it easier for AI to describe you correctly.",

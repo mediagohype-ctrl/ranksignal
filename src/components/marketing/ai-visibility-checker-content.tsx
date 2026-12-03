@@ -10,7 +10,27 @@ const GST = gstOn() ? " + GST" : "";
 
 export const AI_VISIBILITY_FAQ: Qa[] = [
   {
-    q: "Is this AI brand mention checker really free?",
+    q: "How do I check if ChatGPT mentions my brand?",
+    a: (
+      <>
+        Type your business name, what you sell and where into the checker above. We ask ChatGPT the question a customer would ask, with web search
+        on, and show whether your brand is named, where it appears in the list and which competitors are named instead. Gemini and Perplexity get
+        the same question at the same time.
+      </>
+    ),
+  },
+  {
+    q: "How many questions does it ask?",
+    a: (
+      <>
+        One customer question per check, asked to ChatGPT, Gemini and Perplexity, so three answers in total. That is a quick snapshot. To see a
+        reliable picture you need many questions over several weeks, which is what weekly{" "}
+        <Link href="/features/ai-visibility-tracking">AI visibility tracking</Link> does.
+      </>
+    ),
+  },
+  {
+    q: "Is this AI visibility checker free?",
     a: (
       <>
         Yes. There is no sign-up and no card. You can run a few checks every hour. Each check asks ChatGPT, Gemini and Perplexity one customer

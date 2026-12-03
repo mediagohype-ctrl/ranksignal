@@ -11,6 +11,7 @@ import { AI_VISIBILITY_FAQ, AiVisibilityCheckerContent } from "@/components/mark
 import { staticPageMetadata } from "@/lib/seo/metadata";
 import { PAGE_SEO } from "@/lib/seo/pages";
 import { breadcrumbLd, faqLdFromQa, webPageLd } from "@/lib/seo/schema";
+import { PageByline } from "@/components/marketing/page-byline";
 
 const PATH = "/tools/ai-visibility-checker" as const;
 const DESCRIPTION = PAGE_SEO[PATH].description;
@@ -40,6 +41,7 @@ export default function AiVisibilityCheckerPage() {
         ]}
       />
       <PageHero
+        byline={<PageByline path={PATH} />}
         eyebrow="Free AI tool"
         title="Free AI visibility checker: does ChatGPT mention your business?"
         intro={

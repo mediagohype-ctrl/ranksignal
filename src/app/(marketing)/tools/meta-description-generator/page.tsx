@@ -11,6 +11,7 @@ import { DESCRIPTION_TARGET_MAX, DESCRIPTION_TARGET_MIN } from "@/lib/tools/ai-w
 import { staticPageMetadata } from "@/lib/seo/metadata";
 import { PAGE_SEO } from "@/lib/seo/pages";
 import { breadcrumbLd, faqLdFromQa, webPageLd } from "@/lib/seo/schema";
+import { PageByline } from "@/components/marketing/page-byline";
 
 const PATH = "/tools/meta-description-generator" as const;
 const DESCRIPTION = PAGE_SEO[PATH].description;
@@ -42,6 +43,7 @@ export default function MetaDescriptionGeneratorPage() {
         ]}
       />
       <PageHero
+        byline={<PageByline path={PATH} />}
         eyebrow="Free AI tool"
         title="Free AI meta description generator"
         intro={

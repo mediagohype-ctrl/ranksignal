@@ -79,12 +79,22 @@ const DIFFERENT = [
 
 const FAQ: Qa[] = [
   {
-    q: "How much do SEO services for small businesses cost in India?",
+    q: "How much does SEO cost for a small business in India?",
     a: (
       <>
         With {BRAND.name}, the website check is free. Our software, {SELF_PLAN.name}, costs {inr(SELF_PLAN.price)} a month{GST}. Our team&apos;s{" "}
         {DFY_PLAN.name} service costs {inr(DFY_PLAN.price)} a month{GST}, with no setup fee. For a wider view of prices, read our guide to{" "}
         <Link href="/learn/seo-audit-cost-india">SEO audit cost in India</Link>.
+      </>
+    ),
+  },
+  {
+    q: "Is cheap SEO safe?",
+    a: (
+      <>
+        Low price is not the risk; hidden methods are. Cheap SEO becomes unsafe when it relies on bought links, copied or auto-spun content, fake
+        reviews or keyword stuffing, which break Google&apos;s spam policies and can push your site down. Ask exactly what will be done each month,
+        and choose a provider that shows you every change. On {BRAND.name}, nothing changes on your website without your approval.
       </>
     ),
   },
@@ -182,11 +192,11 @@ export default function SeoServicesSmallBusinessPage() {
       />
       <PageHero
         eyebrow="SEO for small businesses"
-        title="SEO services for small businesses in India"
+        title="Affordable SEO services for small businesses in India"
         intro={
           <p>
-            Get found when customers search on Google or ask ChatGPT. Start with a free check, fix things yourself with our software, or let our
-            team do the work. You approve every change.
+            Affordable SEO for small businesses in India: get found when customers search on Google or ask ChatGPT. Start with a free check,
+            fix things yourself with our software from {inr(SELF_PLAN.price)} a month, or let our team do the work. You approve every change.
           </p>
         }
       >

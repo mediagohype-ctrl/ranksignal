@@ -3,14 +3,14 @@ import type { Article } from "@/lib/learn/articles";
 export const article: Article = {
   slug: "how-to-rank-on-chatgpt",
   title: "How to rank your website on ChatGPT in 2026",
-  metaTitle: "How to Rank Your Website on ChatGPT in 2026",
+  metaTitle: "How to Rank Your Website on ChatGPT (2026)",
   description:
-    "How to rank on ChatGPT in 2026: how ChatGPT search picks sources, what gets your pages cited, and how to measure your ChatGPT ranking free.",
+    "How to rank your website on ChatGPT in 2026: how it picks sources, how to get cited and recommended, and how to measure it free.",
   keywords: ["how to rank website on chatgpt", "how to rank on chatgpt in 2026", "chatgpt search ranking", "get cited by chatgpt"],
   published: "2026-11-24",
-  updated: "2026-11-24",
+  updated: "2026-12-03",
   answer:
-    "ChatGPT has no fixed ranking like Google’s ten blue links. It writes a new answer each time, from what its model learned in training plus web pages it finds through ChatGPT search (OAI-SearchBot and search partners). To “rank”, let OAI-SearchBot in, get indexed, publish pages that answer buyer questions directly, and appear on the third-party lists ChatGPT cites.",
+    "You can’t rank on ChatGPT the way you rank on Google, because it writes a new answer every time. But you can get cited: let OAI-SearchBot crawl your site, get indexed in Bing, answer buyer questions clearly on your pages and get mentioned on trusted sites that ChatGPT search reads.",
   keyPoints: [
     "There is no position 1 on ChatGPT: answers change between users, wording and tries, so you measure how often you are named.",
     "ChatGPT draws on two things: what the model learned in training, and live web pages found through ChatGPT search.",

@@ -9,6 +9,7 @@ import { AI_BOTS } from "@/lib/audit/ai-bots";
 import { staticPageMetadata } from "@/lib/seo/metadata";
 import { PAGE_SEO } from "@/lib/seo/pages";
 import { breadcrumbLd, faqLdFromQa, webPageLd } from "@/lib/seo/schema";
+import { PageByline } from "@/components/marketing/page-byline";
 
 const PATH = "/tools/ai-crawler-checker" as const;
 const DESCRIPTION = PAGE_SEO[PATH].description;
@@ -16,6 +17,11 @@ const BOT_COUNT = AI_BOTS.length;
 const OWNER_COUNT = new Set(AI_BOTS.map((b) => b.owner)).size;
 const ANSWER_BOTS = AI_BOTS.filter((b) => b.purpose !== "training").map((b) => b.token);
 const TRAINING_BOTS = AI_BOTS.filter((b) => b.purpose === "training").map((b) => b.token);
+const BOT_TYPE: Record<(typeof AI_BOTS)[number]["purpose"], string> = {
+  search: "AI search / answers",
+  user: "User request",
+  training: "AI training",
+};
 
 export const metadata: Metadata = staticPageMetadata(PATH);
 
@@ -41,6 +47,7 @@ export default function AiCrawlerCheckerPage() {
         ]}
       />
       <PageHero
+        byline={<PageByline path={PATH} />}
         eyebrow="Free tool"
         title="Is my site blocked from AI? Free AI crawler checker"
         intro={
@@ -65,6 +72,34 @@ export default function AiCrawlerCheckerPage() {
             We check {BOT_COUNT} AI crawler names from {OWNER_COUNT} companies against your robots.txt file and tell you, for each one, whether it may
             read your homepage. We also read your homepage for page-level instructions: the robots meta tag, bot-specific tags such as
             meta name=&quot;googlebot&quot;, and the X-Robots-Tag header. We look for noindex, nosnippet, max-snippet:0, noai and noimageai.
+          </p>
+
+          <h2 className="pt-6 text-h2 text-fg">The {BOT_COUNT} AI bots we check</h2>
+          <div className="overflow-x-auto rounded-xl border border-border">
+            <table className="w-full min-w-[560px] border-collapse text-left text-small">
+              <thead className="bg-surface-2 text-fg">
+                <tr>
+                  <th scope="col" className="px-4 py-3 font-semibold">User agent</th>
+                  <th scope="col" className="px-4 py-3 font-semibold">Owner</th>
+                  <th scope="col" className="px-4 py-3 font-semibold">Purpose</th>
+                  <th scope="col" className="px-4 py-3 font-semibold">Type</th>
+                </tr>
+              </thead>
+              <tbody>
+                {AI_BOTS.map((b) => (
+                  <tr key={b.token} className="border-t border-border align-top">
+                    <th scope="row" className="px-4 py-3 font-semibold text-fg">{b.token}</th>
+                    <td className="px-4 py-3">{b.owner}</td>
+                    <td className="px-4 py-3">{b.label}</td>
+                    <td className="px-4 py-3">{BOT_TYPE[b.purpose]}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+          <p>
+            Want the full GPTBot user agent string and copy-paste rules? See our guide to the <Link href="/learn/gptbot">GPTBot user agent</Link> and{" "}
+            <Link href="/learn/robots-txt-for-ai-crawlers">robots.txt for AI crawlers</Link>.
           </p>
 
           <h2 className="pt-6 text-h2 text-fg">Two kinds of AI crawler, two different choices</h2>
@@ -140,7 +175,7 @@ export default function AiCrawlerCheckerPage() {
 
 const FAQ: Qa[] = [
   {
-    q: "Should I block AI crawlers?",
+    q: "Should I block GPTBot and other AI crawlers?",
     a: (
       <>
         Block AI training crawlers if you don&apos;t want your content used to train models; that is a fair choice. Think twice before blocking AI
@@ -165,6 +200,17 @@ const FAQ: Qa[] = [
         No. Google-Extended only controls whether Google may use your content to train and ground Gemini models. AI Overviews are part of Google
         Search and follow your normal Googlebot rules. To limit them, Google points to the nosnippet and max-snippet controls, which also affect your
         normal search snippets.
+      </>
+    ),
+  },
+  {
+    q: "Why is my site blocked even though robots.txt allows bots?",
+    a: (
+      <>
+        Something other than robots.txt is stopping them. The usual causes are a firewall or bot-protection setting (for example
+        at Cloudflare or your host) that blocks AI bots, a security plugin, a &quot;noindex&quot; or &quot;noai&quot; tag on the
+        page, or the server returning an error to unknown visitors. This checker reads your robots.txt and the robots tags on your
+        homepage, so it rules those out; if both look fine, check your firewall and security plugin next.
       </>
     ),
   },

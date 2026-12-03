@@ -3,9 +3,9 @@ import type { Article } from "@/lib/learn/articles";
 export const article: Article = {
   slug: "how-to-measure-geo",
   title: "How to measure generative engine optimization (GEO): metrics, method and a simple tracker",
-  metaTitle: "How to Measure Generative Engine Optimization (GEO)",
+  metaTitle: "How to Measure Generative Engine Optimization (GEO Metrics)",
   description:
-    "How to measure GEO: mention rate, citation rate, share of voice and AI referral traffic. The metrics that show whether your GEO is working.",
+    "Measure GEO the simple way: mention rate, citation rate, share of voice and AI referral traffic, plus a free tracking sheet method.",
   keywords: [
     "how to measure generative engine optimization",
     "how to measure GEO",
@@ -15,7 +15,7 @@ export const article: Article = {
     "share of AI answers",
   ],
   published: "2026-11-24",
-  updated: "2026-11-24",
+  updated: "2026-12-03",
   answer:
     "To measure generative engine optimization, ask AI assistants a fixed set of real customer questions on a schedule and record five things: how often you are named, your share of answers against competitors, whether your site is linked, whether the facts are correct, and your position in lists. Track rates over weeks, not single answers.",
   keyPoints: [
@@ -126,7 +126,7 @@ export const article: Article = {
       heading: "How does MyWebRank automate GEO measurement?",
       paragraphs: [
         "Doing this by hand for 30 questions across three assistants every week is 90 answers to read and log. To get a quick first reading, the free [AI visibility checker](/tools/ai-visibility-checker) asks ChatGPT, Gemini and Perplexity a customer-style question for your category and city, and shows whether each one names you and who it names instead.",
-        "For ongoing tracking, the Do it myself plan (₹1,999/month + GST, 7-day free trial, no card) asks ChatGPT, Gemini and Perplexity your customers’ questions every week and reports how often you are named, linked and described, alongside competitors, with a to-do list of fixes. See [AI visibility tracking](/features/ai-visibility-tracking) for what the report shows. If you want to fix the site side first, the [free website check](/free-check) scores your SEO, AEO, GEO and Brand in about 30 seconds.",
+        "For ongoing tracking, the Do it myself plan (₹1,999/month + GST, 7-day free trial, no card) asks ChatGPT, Gemini and Perplexity your customers’ questions every week and reports how often you are named, linked and described, alongside competitors, with a to-do list of fixes. See our [GEO monitoring tool](/features/ai-visibility-tracking) for what the report shows. If you want to fix the site side first, the [free website check](/free-check) scores your SEO, AEO, GEO and Brand in about 30 seconds.",
         "No tool can promise that AI will mention you. What good measurement gives you is an honest rate, a clear list of gaps, and proof of whether each fix helped.",
       ],
     },
@@ -152,6 +152,8 @@ export const article: Article = {
       q: "Is there a free way to measure GEO?",
       a: "Yes. Track answers by hand in a spreadsheet using the method on this page, and use the free MyWebRank AI visibility checker for a quick reading across ChatGPT, Gemini and Perplexity.",
     },
+    { q: "What is a good AI mention rate?", a: "There is no fixed benchmark, because it depends on your trade, your city and which questions you ask. Compare yourself with the competitors named in the same answers, and watch your own trend: a mention rate that rises over several weeks matters more than any single number." },
+    { q: "How do I see ChatGPT traffic in GA4?", a: "In Google Analytics 4, open Reports → Acquisition → Traffic acquisition and change the dimension to Session source. Visits from AI assistants show up with sources such as chatgpt.com, perplexity.ai, gemini.google.com and copilot.microsoft.com. Some AI visits arrive without a source and are counted as direct, so treat the number as a minimum." },
   ],
   related: ["what-is-geo", "ai-readiness-vs-ai-visibility", "track-brand-mentions-in-chatgpt"],
   cta: { label: "Check if AI names you free", href: "/tools/ai-visibility-checker" },

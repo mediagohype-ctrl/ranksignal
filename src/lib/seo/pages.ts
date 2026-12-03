@@ -34,12 +34,12 @@ const LEGAL = "2026-11-04";
 export const PAGE_SEO = {
   "/": {
     // Home targets the brand; /free-check owns "free website SEO checker" and the tool page owns "AI visibility checker".
-    title: "MyWebRank: Free SEO & AI Search Visibility Check",
+    title: "MyWebRank: SEO, AEO and GEO Checker for Google and ChatGPT",
     absolute: true,
     description:
-      "MyWebRank shows if Google, ChatGPT, Gemini and Perplexity can find your business. Get your free score and top 3 fixes in 30 seconds. No sign up.",
+      "See if Google, ChatGPT, Gemini and Perplexity can find your business. Free SEO, AEO and GEO score with top 3 fixes in 30 seconds.",
     published: "2026-10-28",
-    updated: "2026-11-13",
+    updated: "2026-12-03",
   },
   "/features": {
     title: "SEO Audit & AI Visibility Tracking Features",
@@ -85,18 +85,18 @@ export const PAGE_SEO = {
   // /tools/ai-mention-checker now redirects to /tools/ai-visibility-checker (src/lib/seo/redirects.ts).
   // The two makers below moved to the names people search for; the old addresses redirect.
   "/tools/faq-schema-generator": {
-    title: "FAQ Schema Generator: Free JSON-LD Markup Tool",
+    title: "FAQ Schema Markup Generator: Free JSON-LD Tool",
     description:
-      "Free FAQ schema markup generator. Add your questions, get valid FAQPage JSON-LD code, and paste it into your site. Works with WordPress, Shopify and Next.js.",
+      "Free FAQ schema markup generator. Add your questions, get valid FAQPage JSON-LD and paste it into WordPress, Shopify or Next.js.",
     published: "2026-11-04",
-    updated: "2026-11-20",
+    updated: "2026-12-03",
   },
   "/tools/llms-txt-generator": {
-    title: "Free llms.txt Generator & Checker",
+    title: "llms.txt Generator Free: Create and Check Your llms.txt File",
     description:
-      "Free llms.txt file generator. Create your llms.txt in 2 minutes, copy it to your site root, then test it with our llms.txt checker. No sign up.",
+      "Free llms.txt file generator and checker. Create your llms.txt in 2 minutes, test the one you have, and add it to your site.",
     published: "2026-11-04",
-    updated: "2026-11-20",
+    updated: "2026-12-03",
   },
   "/tools/meta-tag-checker": {
     title: "Free Meta Tag Checker for Titles & Descriptions",
@@ -113,11 +113,11 @@ export const PAGE_SEO = {
     updated: "2026-11-20",
   },
   "/tools/schema-checker": {
-    title: "Schema Checker: Test FAQ & JSON-LD Markup Free",
+    title: "FAQ Schema Checker and Schema Markup Validator (Free Tool)",
     description:
-      "Free FAQ schema checker. Test any page's JSON-LD for errors, missing fields and FAQPage issues, then fix them before Google sees them.",
+      "Free FAQ schema checker. Test your FAQPage and JSON-LD markup for errors and missing fields, plus 10 more schema types. No sign up.",
     published: TODAY,
-    updated: "2026-11-20",
+    updated: "2026-12-03",
   },
   "/tools/robots-txt-tester": {
     title: "Free Robots.txt Tester for Any URL",
@@ -129,9 +129,9 @@ export const PAGE_SEO = {
   "/tools/ai-crawler-checker": {
     title: "AI Crawler Checker: Free AI Bot Access Test",
     description:
-      "Free AI bot access checker. See if GPTBot, ClaudeBot, PerplexityBot and Google-Extended can crawl your site or are blocked by robots.txt.",
+      "Free AI bot access checker. See if GPTBot, ClaudeBot, PerplexityBot and 7 more AI crawlers can read your site or are blocked.",
     published: TODAY,
-    updated: "2026-11-20",
+    updated: "2026-12-03",
   },
   "/tools/sitemap-checker": {
     title: "Free XML Sitemap Checker & Validator",
@@ -205,32 +205,53 @@ export const PAGE_SEO = {
     updated: TODAY,
   },
   "/tools/ai-visibility-checker": {
-    title: "Free AI Visibility Checker for ChatGPT",
+    title: "Free AI Visibility Checker: ChatGPT Brand Mention Check",
     description:
-      "Free ChatGPT visibility checker. See if ChatGPT, Gemini and Perplexity mention your brand, which competitors they name instead, and how to fix it.",
+      "Free AI visibility checker. See if ChatGPT, Gemini and Perplexity mention your brand, which competitors they name, and what to fix.",
     published: "2026-11-24",
-    updated: "2026-11-24",
+    updated: "2026-12-03",
   },
   "/features/ai-visibility-tracking": {
     title: "ChatGPT Brand Mention Tracking & GEO Monitoring",
     description:
-      "Track how often ChatGPT, Gemini, Perplexity and Google AI Overviews mention your brand. A GEO monitoring tool with weekly mention rates and competitor share.",
+      "Track how often ChatGPT, Gemini and Perplexity mention your brand vs competitors. Weekly GEO monitoring with simple fixes. Try free.",
     published: "2026-11-24",
-    updated: "2026-11-24",
+    updated: "2026-12-03",
   },
   "/ai-visibility-for-agencies": {
-    title: "AI Visibility Tool for Agencies",
+    title: "AI Visibility Tool for Agencies: White Label Client Reports",
     description:
-      "Track AI visibility for every client in one dashboard. Monitor ChatGPT and Gemini brand mentions, GEO scores and fixes, with reports your clients understand.",
+      "Track ChatGPT and Gemini mentions for every client in one dashboard. White label reports with your logo, GEO scores and fixes.",
     published: "2026-11-27",
-    updated: "2026-11-27",
+    updated: "2026-12-03",
+  },
+  "/tools/shopify-seo-checker": {
+    title: "Free Shopify SEO Checker: Audit Your Store in 30 Seconds",
+    description:
+      "Free Shopify SEO checker. Scan your store for title, speed, schema and AI visibility issues, and get fixes written for Shopify.",
+    published: "2026-12-03",
+    updated: "2026-12-03",
+  },
+  "/tools/wordpress-seo-checker": {
+    title: "Free WordPress SEO Checker: Scan Your Site in 30 Seconds",
+    description:
+      "Free WordPress SEO checker. Scan your site for title, speed, schema and AI visibility issues, with fixes for Yoast and Rank Math.",
+    published: "2026-12-03",
+    updated: "2026-12-03",
+  },
+  "/local-seo-checker-delhi": {
+    title: "Local SEO Checker Delhi: Free Check for Delhi Businesses",
+    description:
+      "Free local SEO check for Delhi businesses. See what stops your website from showing up in local searches, and get simple fixes.",
+    published: "2026-12-03",
+    updated: "2026-12-03",
   },
   "/seo-services-small-business": {
-    title: "SEO Services for Small Businesses in India",
+    title: "Affordable SEO Services for Small Businesses in India",
     description:
-      "SEO for small businesses in India: a free website check, SEO audit software from ₹1,999 a month, or our team does the work. You approve every change.",
+      "Affordable SEO for small businesses in India: a free check, a DIY plan from ₹1,999 a month, or our team does it for you.",
     published: "2026-11-24",
-    updated: "2026-11-24",
+    updated: "2026-12-03",
   },
   "/compare/semrush-alternatives": {
     title: "Best Semrush Alternatives in India (2026)",

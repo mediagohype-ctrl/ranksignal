@@ -3,14 +3,14 @@ import type { Article } from "@/lib/learn/articles";
 export const article: Article = {
   slug: "google-ai-overview",
   title: "How to show up in Google AI Overview: what Google actually says",
-  metaTitle: "How to Show Up in Google AI Overview (2026 Guide)",
+  metaTitle: "How to Show Up and Appear in Google AI Overviews (2026)",
   description:
-    "How to appear in Google AI Overview: what Google picks, how to structure your content, and how to check if your pages are being cited.",
+    "How to appear in Google AI Overviews: what Google picks, how to write passages it can quote, and how to check if your pages show up.",
   keywords: ["how to show up in google ai overview", "how to appear in google ai overview", "google ai overview seo", "ai overviews ranking"],
   published: "2026-11-24",
-  updated: "2026-11-24",
+  updated: "2026-12-03",
   answer:
-    "Google says there are no special requirements to appear in AI Overviews beyond normal SEO best practices. Your page must be indexed and eligible to show in Google Search with a snippet. After that, helpful people-first content, clear answer-first passages under question headings, and structured data that matches the page give Google good material to link.",
+    "There is no special code or file for AI Overviews. Google says a page has to be indexed and eligible to show a normal snippet in Search. After that, clear passages that answer the question directly, under question-shaped headings, have the best chance of being used as a supporting link.",
   keyPoints: [
     "No special file, tag or schema is needed for AI Overviews — Google says so in its “AI features and your website” guide.",
     "To be shown as a supporting link, a page must be indexed and eligible to appear in Search with a snippet.",

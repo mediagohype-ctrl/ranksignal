@@ -10,7 +10,8 @@ import {
   CUSTOM_CONTACT_HREF, CUSTOM_PLAN, DFY_PLAN, SELF_PLAN, TRIAL_DAYS, aiCheckedLine, engineNamesLine, gstOn, inr, newTabProps, num, priceNote,
 } from "@/components/marketing/plans";
 import { staticPageMetadata } from "@/lib/seo/metadata";
-import { breadcrumbLd, faqLdFromQa, webPageLd } from "@/lib/seo/schema";
+import { breadcrumbLd, faqLdFromQa, siteUrl, webPageLd } from "@/lib/seo/schema";
+import { PAGE_SEO } from "@/lib/seo/pages";
 
 const PATH = "/features/ai-visibility-tracking" as const;
 
@@ -78,11 +79,29 @@ const FAQ: Qa[] = [
     ),
   },
   {
-    q: "Which AI assistants do you track?",
+    q: "Which AI tools are tracked on each plan?",
     a: (
       <>
         {SELF_PLAN.name} tracks {SELF_ENGINES}. On {DFY_PLAN.name}, our team can track up to five AI assistants, adding Claude and Grok. Each answer is
         one question asked to one AI assistant.
+      </>
+    ),
+  },
+  {
+    q: "How often are answers checked?",
+    a: (
+      <>
+        {aiCheckedLine(SELF_PLAN.id)} on {SELF_PLAN.name}, up to {SELF_PLAN.ai.questionsPerCheck} customer questions each time. Every answer is
+        saved, so you can open it later and compare it with the next check.
+      </>
+    ),
+  },
+  {
+    q: "Can I track competitors?",
+    a: (
+      <>
+        Yes. Add the competitors you care about and every check counts how often each one is named next to you. You also see the other business
+        names that keep coming up in the answers, even ones you didn&apos;t add.
       </>
     ),
   },
@@ -122,6 +141,20 @@ export default function AiVisibilityTrackingPage() {
     <>
       <JsonLd
         data={[
+          {
+            "@context": "https://schema.org",
+            "@type": "SoftwareApplication",
+            name: `${BRAND.name} AI visibility tracking`,
+            applicationCategory: "BusinessApplication",
+            operatingSystem: "Any",
+            url: `${siteUrl()}${PATH}`,
+            description: PAGE_SEO[PATH].description,
+            provider: { "@id": `${siteUrl()}/#organization` },
+            offers: [
+              { "@type": "Offer", name: SELF_PLAN.name, price: String(SELF_PLAN.price), priceCurrency: "INR", url: `${siteUrl()}/pricing` },
+              { "@type": "Offer", name: DFY_PLAN.name, price: String(DFY_PLAN.price), priceCurrency: "INR", url: `${siteUrl()}/done-for-you` },
+            ],
+          },
           webPageLd(PATH),
           faqLdFromQa(FAQ),
           breadcrumbLd([

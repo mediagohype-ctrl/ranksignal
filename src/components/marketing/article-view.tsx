@@ -8,6 +8,7 @@ import { AuthorBox, Byline, RelatedBlock, personLd } from "@/components/marketin
 import { breadcrumbLd, faqLd, siteUrl } from "@/lib/seo/schema";
 import { FinalCta, JsonLd, PageHero, Prose, inkPill } from "@/components/marketing/ui";
 import { RichText } from "@/components/marketing/rich-text";
+import { CodeBlock } from "@/components/marketing/code-block";
 
 const LABELS = {
   en: {
@@ -156,11 +157,7 @@ export function ArticleView({ a, related, lang = "en" }: { a: Article; related: 
                       ))}
                     </ol>
                   )}
-                  {s.code && (
-                    <pre className="not-prose overflow-x-auto rounded-xl border border-border bg-surface-2 p-4 text-[0.8125rem] leading-relaxed text-fg">
-                      <code>{s.code}</code>
-                    </pre>
-                  )}
+                  {s.code && <CodeBlock code={s.code} />}
                 </section>
               ))}
               <section id="faq" aria-labelledby="faq-h">

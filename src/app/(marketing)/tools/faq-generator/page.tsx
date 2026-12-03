@@ -10,6 +10,7 @@ import { AI_INPUT_LIMITS } from "@/lib/tools/ai-writing-checks";
 import { staticPageMetadata } from "@/lib/seo/metadata";
 import { PAGE_SEO } from "@/lib/seo/pages";
 import { breadcrumbLd, faqLdFromQa, webPageLd } from "@/lib/seo/schema";
+import { PageByline } from "@/components/marketing/page-byline";
 
 const PATH = "/tools/faq-generator" as const;
 const DESCRIPTION = PAGE_SEO[PATH].description;
@@ -41,6 +42,7 @@ export default function FaqGeneratorPage() {
         ]}
       />
       <PageHero
+        byline={<PageByline path={PATH} />}
         eyebrow="Free AI tool"
         title="Free FAQ question generator"
         intro={

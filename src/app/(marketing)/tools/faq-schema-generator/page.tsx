@@ -11,6 +11,7 @@ import { FAQ_SCHEMA_EXAMPLE } from "@/lib/tools/faq-schema-check";
 import { staticPageMetadata } from "@/lib/seo/metadata";
 import { PAGE_SEO } from "@/lib/seo/pages";
 import { breadcrumbLd, faqLdFromQa, webPageLd } from "@/lib/seo/schema";
+import { PageByline } from "@/components/marketing/page-byline";
 
 const PATH = "/tools/faq-schema-generator" as const;
 const DESCRIPTION = PAGE_SEO[PATH].description;
@@ -19,7 +20,7 @@ export const metadata: Metadata = staticPageMetadata(PATH);
 
 const HOW = [
   { q: "What is this code?", a: "It's a small hidden note on your page that lists your questions and answers in a format Google and AI tools read easily. Visitors don't see it." },
-  { q: "Where do I paste it?", a: "On the same page that shows these questions and answers. In WordPress, add a \"Custom HTML\" block and paste it there." },
+  { q: "Where do I paste FAQ schema in WordPress or Shopify?", a: "On the same page that shows these questions and answers. In WordPress, add a \"Custom HTML\" block and paste it there. In Shopify, add it to your theme code (Online Store → Themes → Edit code) in the template for that page or product, or use an app that adds JSON-LD." },
   { q: "Does it cost anything?", a: "No. The tool is free and runs in your browser. We don't save what you type." },
 ];
 
@@ -46,6 +47,7 @@ export default function FaqMarkupMakerPage() {
         ]}
       />
       <PageHero
+        byline={<PageByline path={PATH} />}
         eyebrow="Free tool"
         title="Free FAQ schema generator: info for Google and AI"
         intro={<p>Type the questions customers ask and your answers. Copy the code onto your page so Google and AI tools can quote you.</p>}
@@ -78,7 +80,11 @@ export default function FaqMarkupMakerPage() {
               up to 300 characters and each answer up to 2,000 characters.
             </li>
             <li>Show the same questions and answers as visible text on that page. The code must match what visitors can read.</li>
-            <li>Copy the code and paste it into that page, for example in a WordPress &quot;Custom HTML&quot; block.</li>
+            <li>
+              Copy the code and paste it into that page, for example in a WordPress &quot;Custom HTML&quot; block. Then run the free{" "}
+              <Link href="/tools/wordpress-seo-checker">WordPress SEO checker</Link> or{" "}
+              <Link href="/tools/schema-checker">check your FAQ schema</Link> to confirm it works.
+            </li>
             <li>
               Test the page with Google&apos;s{" "}
               <SourceLink href="https://search.google.com/test/rich-results">Rich Results Test</SourceLink> or the{" "}
@@ -142,7 +148,7 @@ export default function FaqMarkupMakerPage() {
 
 const MORE: Qa[] = [
   {
-    q: "Will FAQ code give me the drop-down answers in Google?",
+    q: "Does FAQ schema still show in Google?",
     a: (
       <>
         Probably not on its own. Since August 2023, Google shows FAQ rich results mainly for well-known government and health
@@ -165,7 +171,8 @@ const MORE: Qa[] = [
     q: "How do I check that my FAQ code works?",
     a: (
       <>
-        Paste your page address into a structured data testing tool and look for an FAQPage item with no errors. Our{" "}
+        Paste your page address into our <Link href="/tools/schema-checker">FAQ schema checker</Link> to check your FAQ schema
+        for errors and missing fields. Our{" "}
         <Link href="/free-check">free website check</Link> also reports whether your pages carry FAQ code, alongside your other
         scores, each from 0 to 100.
       </>

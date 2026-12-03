@@ -15,9 +15,9 @@ export const article: Article = {
     "brand monitoring in AI",
   ],
   published: "2026-11-24",
-  updated: "2026-11-24",
+  updated: "2026-12-03",
   answer:
-    "To track brand mentions in ChatGPT, list the questions your customers ask, ask each one in a new chat (logged out or in a private window), and record whether your business is named, linked and described correctly, and who is named instead. Repeat every week, because answers vary. A free AI visibility checker does a first reading in seconds.",
+    "To check if ChatGPT mentions your business, ask it 10 to 20 questions your customers ask, note whether you are named and who is named instead, and repeat every week, because answers change from one try to the next. A free AI visibility checker does the first check for you in seconds.",
   keyPoints: [
     "ChatGPT has no dashboard that tells businesses when they are mentioned; you have to ask it and record the answers.",
     "Ask the questions customers ask, without your brand name, to see if ChatGPT suggests you unprompted.",

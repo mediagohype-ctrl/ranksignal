@@ -202,8 +202,21 @@ export default function HomePage() {
         ...(dfsConfigured() ? ["Google rank tracking", "Keyword research", "Competitor analysis"] : []),
         ...(backlinksEnabled() ? ["Backlink checker"] : []),
       ],
-      offers: { "@type": "Offer", price: "0", priceCurrency: "INR", description: "Free website check, no sign-up" },
+      offers: [
+        { "@type": "Offer", price: "0", priceCurrency: "INR", description: "Free website check, no sign-up", url: `${SITE}/free-check` },
+        { "@type": "Offer", name: SELF_PLAN.name, price: String(SELF_PLAN.price), priceCurrency: "INR", description: "Monthly software plan, you make the fixes", url: `${SITE}/pricing` },
+      ],
       publisher: { "@id": `${SITE}/#organization` },
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "Service",
+      name: `${DFY_PLAN.name}: done-for-you SEO, AEO and GEO`,
+      serviceType: "SEO, AEO and GEO service",
+      url: `${SITE}/done-for-you`,
+      provider: { "@id": `${SITE}/#organization` },
+      areaServed: { "@type": "Country", name: "India" },
+      offers: { "@type": "Offer", price: String(DFY_PLAN.price), priceCurrency: "INR", url: `${SITE}/done-for-you` },
     },
     {
       "@context": "https://schema.org",
@@ -231,7 +244,7 @@ export default function HomePage() {
             className="inline-flex items-center gap-2 rounded-full border border-[#DCE3F5] bg-white px-4 py-2 text-[13px] font-semibold text-mk-accent sm:text-sm"
           >
             <Sparkles aria-hidden size={16} strokeWidth={2.4} />
-            Free website check for Google and ChatGPT
+            Free SEO, AEO and GEO checker for Google and ChatGPT
           </h1>
           {/* Two clean lines: "Are they finding you?" never breaks (sized by screen width so it fits on any phone). */}
           <h2 className="font-display text-[clamp(1.5rem,7.6vw,4.5rem)] font-bold leading-[1.08] tracking-[-0.03em]">
@@ -628,6 +641,21 @@ export default function HomePage() {
               );
             })}
           </ul>
+          <p className="text-center text-[15px] leading-relaxed text-mk-text-soft sm:text-base">
+            Built your site on Shopify or WordPress? Try the free{" "}
+            <Link href="/tools/shopify-seo-checker" className="font-semibold text-mk-accent underline-offset-4 hover:underline">
+              Shopify SEO checker
+            </Link>{" "}
+            or{" "}
+            <Link href="/tools/wordpress-seo-checker" className="font-semibold text-mk-accent underline-offset-4 hover:underline">
+              WordPress SEO checker
+            </Link>
+            . Running an agency? See our{" "}
+            <Link href="/ai-visibility-for-agencies" className="font-semibold text-mk-accent underline-offset-4 hover:underline">
+              AI visibility tool for agencies
+            </Link>
+            .
+          </p>
         </div>
       </section>
 
@@ -735,6 +763,17 @@ export default function HomePage() {
               </details>
             ))}
           </div>
+          <p className="text-center text-[15px] text-mk-text-soft">
+            New to this? Read{" "}
+            <Link href="/learn/seo-vs-aeo-vs-geo" className="font-semibold text-mk-accent underline-offset-4 hover:underline">
+              SEO vs AEO vs GEO
+            </Link>{" "}
+            in plain words, or try the{" "}
+            <Link href="/tools/ai-visibility-checker" className="font-semibold text-mk-accent underline-offset-4 hover:underline">
+              free AI visibility checker
+            </Link>
+            .
+          </p>
           <p className="text-center text-[15px] text-mk-text-soft">
             Something else?{" "}
             <Link href="/contact" className="font-semibold text-mk-accent underline-offset-4 hover:underline">

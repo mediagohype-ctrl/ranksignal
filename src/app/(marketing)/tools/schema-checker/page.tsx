@@ -10,6 +10,7 @@ import { PAGE_TOOL_LIMITS } from "@/lib/free-check/limits";
 import { staticPageMetadata } from "@/lib/seo/metadata";
 import { PAGE_SEO } from "@/lib/seo/pages";
 import { breadcrumbLd, faqLdFromQa, webPageLd } from "@/lib/seo/schema";
+import { PageByline } from "@/components/marketing/page-byline";
 
 const PATH = "/tools/schema-checker" as const;
 const DESCRIPTION = PAGE_SEO[PATH].description;
@@ -45,8 +46,9 @@ export default function SchemaCheckerPage() {
         ]}
       />
       <PageHero
+        byline={<PageByline path={PATH} />}
         eyebrow="Free tool"
-        title="Free schema markup checker (JSON-LD)"
+        title="Free FAQ schema checker and schema markup validator"
         intro={
           <p>
             Enter a page address. See every block of schema markup on it, which types it describes, any broken code, and the
@@ -167,6 +169,27 @@ export default function SchemaCheckerPage() {
 }
 
 const FAQ: Qa[] = [
+  {
+    q: "Why is my FAQ schema not showing in Google?",
+    a: (
+      <>
+        Usually because Google no longer shows FAQ rich results for most websites: since August 2023 they appear mainly for
+        well-known government and health sites. Valid FAQ code is still read by Google and AI tools. If your code has errors, or
+        the questions in it are not visible on the page, fix that first; this checker lists both.
+      </>
+    ),
+  },
+  {
+    q: "What are the most common FAQ schema errors?",
+    a: (
+      <>
+        A missing <code>mainEntity</code> list, a Question without <code>acceptedAnswer</code>, an answer without{" "}
+        <code>text</code>, curly quotes instead of straight quotes, and a missing comma between questions. Also common: questions
+        in the code that do not appear on the page. See a working{" "}
+        <Link href="/learn/faq-schema-example">FAQ schema example</Link> to compare.
+      </>
+    ),
+  },
   {
     q: "Will valid schema markup get me rich results?",
     a: (

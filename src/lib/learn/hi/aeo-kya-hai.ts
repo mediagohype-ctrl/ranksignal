@@ -3,9 +3,9 @@ import type { Article } from "@/lib/learn/articles";
 export const article: Article = {
   slug: "aeo-kya-hai",
   title: "AEO क्या है? (AEO kya hai) Answer Engine Optimization आसान भाषा में",
-  metaTitle: "AEO Kya Hai? AEO Ka Full Form aur Matlab",
+  metaTitle: "AEO Kya Hai? AEO Kya Hota Hai, Full Form aur Matlab",
   description:
-    "AEO kya hota hai? AEO ka full form Answer Engine Optimization hai. आसान हिंदी में जानें AEO कैसे काम करता है और SEO से कैसे अलग है।",
+    "AEO kya hai aur AEO kya hota hai? AEO ka full form Answer Engine Optimization hai. आसान हिंदी में जानें यह कैसे काम करता है।",
   keywords: [
     "AEO kya hai",
     "aeo kya hota hai",
@@ -15,9 +15,9 @@ export const article: Article = {
     "AEO और SEO में फ़र्क",
   ],
   published: "2026-11-24",
-  updated: "2026-11-24",
+  updated: "2026-12-03",
   answer:
-    "AEO यानी Answer Engine Optimization। इसका मतलब है अपनी वेबसाइट के पेज ऐसे लिखना कि Google के featured snippet, AI Overviews, वॉइस असिस्टेंट और ChatGPT जैसे AI आपके पेज से सीधा जवाब उठाकर ग्राहक को दिखा सकें। SEO से आपको लिंक की लिस्ट में जगह मिलती है, AEO से आपका जवाब ही ग्राहक के सामने आता है।",
+    "AEO का full form Answer Engine Optimization है। इसका मतलब है अपना content ऐसे लिखना कि Google के featured snippet, AI Overviews और ChatGPT जैसे AI आपका जवाब सीधे ग्राहक को दिखाएँ। SEO से आपको लिंक की लिस्ट में जगह मिलती है, AEO से आपका जवाब ही ग्राहक के सामने आता है।",
   keyPoints: [
     "AEO का full form है Answer Engine Optimization।",
     "AEO सिर्फ़ keywords पर नहीं, ग्राहकों के असली सवालों पर काम करता है, जैसे “इसकी कीमत कितनी है?”।",
@@ -41,6 +41,7 @@ export const article: Article = {
       paragraphs: [
         "SEO (Search Engine Optimization) पूरे पेज को Google के नतीजों में ऊपर लाने का काम है। AEO उसी पेज के एक हिस्से, यानी एक जवाब, को कोट करवाने का काम है। दोनों की नींव एक ही है: वेबसाइट Google पढ़ सके, जल्दी खुले, भरोसेमंद हो और काम की जानकारी दे। AEO इसमें सवालों की रिसर्च, जवाब लिखने का तरीका और structured data जोड़ता है।",
         "एक आसान तरीका याद रखने का: SEO तय करता है कि आप कमरे में हैं या नहीं, AEO तय करता है कि बोलने का मौका आपको मिलेगा या नहीं। AI असिस्टेंट वाला हिस्सा समझने के लिए हमारी गाइड [GEO क्या है](/hi/learn/geo-kya-hai) पढ़ें।",
+        "English में पढ़ना चाहें तो देखें [What is AEO](/learn/what-is-aeo)।",
       ],
       table: {
         head: ["", "SEO", "AEO"],
@@ -105,7 +106,7 @@ export const article: Article = {
       a: "AEO का full form है Answer Engine Optimization। इसका मतलब है अपने पेज ऐसे लिखना और सजाना कि Google, वॉइस असिस्टेंट और ChatGPT जैसे AI उनसे सीधा जवाब उठाकर दिखा सकें।",
     },
     {
-      q: "क्या AEO और SEO एक ही चीज़ हैं?",
+      q: "AEO aur SEO mein kya fark hai?",
       a: "नहीं। AEO, SEO के ऊपर बनता है। SEO पेज को Google के नतीजों में लाता है, AEO उस पेज के किसी खास जवाब को featured snippet, AI Overviews या AI चैट में कोट करवाने पर काम करता है।",
     },
     {
@@ -119,6 +120,10 @@ export const article: Article = {
     {
       q: "AEO का असर दिखने में कितना समय लगता है?",
       a: "पेज दोबारा crawl होने के बाद लिखावट के बदलाव कुछ दिनों से कुछ हफ़्तों में दिख सकते हैं। मुकाबले वाले सवालों पर जगह बनाने में आम तौर पर महीनों लगते हैं, और कोई भी इसकी गारंटी नहीं दे सकता।",
+    },
+    {
+      q: "AEO kaise kare?",
+      a: "हर ज़रूरी पेज पर ग्राहक का असली सवाल हेडिंग में लिखें, उसके ठीक नीचे 40–60 शब्दों में सीधा जवाब दें, पेज पर दिखने वाले FAQ के लिए FAQ schema जोड़ें, और यह पक्का करें कि Google आपका पेज crawl और index कर सके। फिर देखें कि आपका जवाब featured snippet या AI Overviews में आ रहा है या नहीं।",
     },
   ],
   related: ["geo-kya-hai", "chatgpt-mention"],

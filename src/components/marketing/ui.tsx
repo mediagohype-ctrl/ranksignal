@@ -99,11 +99,14 @@ export function PageHero({
   eyebrow,
   title,
   intro,
+  byline,
   children,
 }: {
   eyebrow?: string;
   title: string;
   intro: ReactNode;
+  /** Optional "By … · Updated …" line under the intro (see PageByline). */
+  byline?: ReactNode;
   children?: ReactNode;
 }) {
   return (
@@ -112,6 +115,7 @@ export function PageHero({
         {eyebrow && <HeroEyebrow>{eyebrow}</HeroEyebrow>}
         <h1 className="mt-5 max-w-3xl text-balance text-h1 text-navy-fg">{title}</h1>
         <div className="mt-5 max-w-2xl text-lead text-navy-fg/80">{intro}</div>
+        {byline && <div className="mt-4">{byline}</div>}
         {children && <div className="mt-8">{children}</div>}
       </div>
     </div>

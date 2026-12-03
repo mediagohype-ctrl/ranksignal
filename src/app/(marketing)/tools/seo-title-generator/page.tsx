@@ -10,6 +10,7 @@ import { AI_TOOL_LIMITS } from "@/lib/free-check/limits";
 import { staticPageMetadata } from "@/lib/seo/metadata";
 import { PAGE_SEO } from "@/lib/seo/pages";
 import { breadcrumbLd, faqLdFromQa, webPageLd } from "@/lib/seo/schema";
+import { PageByline } from "@/components/marketing/page-byline";
 
 const PATH = "/tools/seo-title-generator" as const;
 const DESCRIPTION = PAGE_SEO[PATH].description;
@@ -41,6 +42,7 @@ export default function SeoTitleGeneratorPage() {
         ]}
       />
       <PageHero
+        byline={<PageByline path={PATH} />}
         eyebrow="Free AI tool"
         title="Free AI SEO title generator"
         intro={

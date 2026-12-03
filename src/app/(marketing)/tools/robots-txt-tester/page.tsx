@@ -8,6 +8,7 @@ import { QaSection, SourcesList, SourceLink, type Qa } from "@/components/market
 import { staticPageMetadata } from "@/lib/seo/metadata";
 import { PAGE_SEO } from "@/lib/seo/pages";
 import { breadcrumbLd, faqLdFromQa, webPageLd } from "@/lib/seo/schema";
+import { PageByline } from "@/components/marketing/page-byline";
 
 const PATH = "/tools/robots-txt-tester" as const;
 const DESCRIPTION = PAGE_SEO[PATH].description;
@@ -36,6 +37,7 @@ export default function RobotsTxtTesterPage() {
         ]}
       />
       <PageHero
+        byline={<PageByline path={PATH} />}
         eyebrow="Free tool"
         title="Free robots.txt tester for Google and AI crawlers"
         intro={

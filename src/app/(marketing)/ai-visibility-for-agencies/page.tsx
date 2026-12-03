@@ -8,7 +8,8 @@ import { QaSection, type Qa } from "@/components/marketing/answers";
 import { ServicesCta } from "@/components/marketing/services-ui";
 import { CUSTOM_CONTACT_HREF, CUSTOM_PLAN, DFY_PLAN, newTabProps, priceNote } from "@/components/marketing/plans";
 import { staticPageMetadata } from "@/lib/seo/metadata";
-import { breadcrumbLd, faqLdFromQa, webPageLd } from "@/lib/seo/schema";
+import { breadcrumbLd, faqLdFromQa, siteUrl, webPageLd } from "@/lib/seo/schema";
+import { PAGE_SEO } from "@/lib/seo/pages";
 
 // Landing page for "AI visibility tool for agencies" (SEO sheet, 27 Nov 2026). Every claim here maps to a real
 // feature: the Custom plan (plans.ts), the "All websites" screen (/app/portfolio), white-label branding
@@ -83,6 +84,16 @@ const FAQ: Qa[] = [
     ),
   },
   {
+    q: "Is there agency pricing?",
+    a: (
+      <>
+        Yes. Agencies use the {CUSTOM_PLAN.name} plan, priced around how many client websites you track and how much help you want, so there is no
+        fixed public price. <a href={CUSTOM_CONTACT_HREF}>Message us on WhatsApp</a> with your number of clients for a quote. A single client
+        website can also start on our <Link href="/pricing">standard plans</Link>.
+      </>
+    ),
+  },
+  {
     q: "Can you do the fixes for my clients?",
     a: (
       <>
@@ -108,6 +119,17 @@ export default function AiVisibilityForAgenciesPage() {
     <>
       <JsonLd
         data={[
+          {
+            "@context": "https://schema.org",
+            "@type": "Service",
+            name: "AI visibility tracking for agencies",
+            serviceType: "AI visibility tracking and white label reporting",
+            description: PAGE_SEO[PATH].description,
+            url: `${siteUrl()}${PATH}`,
+            provider: { "@id": `${siteUrl()}/#organization` },
+            areaServed: [{ "@type": "Country", name: "India" }, "Worldwide"],
+            audience: { "@type": "BusinessAudience", audienceType: "Digital marketing and SEO agencies" },
+          },
           webPageLd(PATH),
           faqLdFromQa(FAQ),
           breadcrumbLd([
@@ -118,7 +140,7 @@ export default function AiVisibilityForAgenciesPage() {
       />
       <PageHero
         eyebrow="For agencies"
-        title="AI visibility tool for agencies: every client's AI mentions in one dashboard"
+        title="AI visibility tool for agencies, with white label client reports"
         intro={
           <p>
             Your clients are starting to ask why ChatGPT recommends their competitors. {BRAND.name} tracks how often ChatGPT, Gemini and Perplexity

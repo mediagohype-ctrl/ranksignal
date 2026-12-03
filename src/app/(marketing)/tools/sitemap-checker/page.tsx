@@ -10,6 +10,7 @@ import { PAGE_SEO } from "@/lib/seo/pages";
 import { breadcrumbLd, faqLdFromQa, webPageLd } from "@/lib/seo/schema";
 import { SITEMAP_LIMITS } from "@/lib/tools/sitemap-check";
 import { GENERATOR_MAX_URLS } from "@/lib/tools/sitemap-generate";
+import { PageByline } from "@/components/marketing/page-byline";
 
 const PATH = "/tools/sitemap-checker" as const;
 const DESCRIPTION = PAGE_SEO[PATH].description;
@@ -39,6 +40,7 @@ export default function SitemapCheckerPage() {
         ]}
       />
       <PageHero
+        byline={<PageByline path={PATH} />}
         eyebrow="Free tool"
         title="Free XML sitemap checker and generator"
         intro={
